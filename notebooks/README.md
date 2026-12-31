@@ -15,7 +15,7 @@ There are two kinds:
 | Notebook | What it does | Relevance |
 |---|---|---|
 | [`topic_model.ipynb`](topic_model.ipynb) | BERTopic on the ZORA abstracts: embeddings, UMAP, HDBSCAN and KMeans, topic names with GPT. Writes [`topic_data.json`](topic_data.json) | **High.** Exploration behind the topic collections ([docs](../docs/dataset.md)) |
-| [`model_comparison.ipynb`](model_comparison.ipynb) | Compares the SDG predictions of Aurora and Dvdblk as histograms, and tries rescaling and softmax variants. Writes `sdg_histograms/` (not in the repository; a copy is in the database backup under `extras-2026-12-19/repo-files/`) | **High.** Led to the 0.85 rescaling in [`load_mariadb_scaler.py`](../utils/mariadb/load_mariadb_scaler.py) and the model choice |
+| [`model_comparison.ipynb`](model_comparison.ipynb) | Compares the SDG predictions of Aurora and Dvdblk as histograms, and tries rescaling and softmax variants. Writes `sdg_histograms/` (not in the repository; a copy is in the database backup under `extras/repo-files/`) | **High.** Led to the 0.85 rescaling in [`load_mariadb_scaler.py`](../utils/mariadb/load_mariadb_scaler.py) and the model choice |
 | [`exploration.ipynb`](exploration.ipynb) | First BERTopic run on the publications in Qdrant, with interactive Plotly maps | Medium. Earlier step before `topic_model.ipynb` |
 | [`publication_comparison.ipynb`](publication_comparison.ipynb) | Compares the publication IDs in MariaDB and Qdrant (missing and added) | Low. One-off consistency check |
 | [`osdg_dataset_exploration.ipynb`](osdg_dataset_exploration.ipynb) (Colab) | SDG and agreement distribution in the [OSDG Community Dataset](https://zenodo.org/communities/osdg) | Low. Early look at an SDG dataset with labels from people; the system uses ZORA |
