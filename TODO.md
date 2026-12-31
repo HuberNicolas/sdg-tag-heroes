@@ -12,8 +12,9 @@ published.
   private repository `sdg-tag-heroes-db-backup` (`verify --restore-test` passed); the MongoDB dump also restores into
   MongoDB 7.0
 - [x] Move this machine's MongoDB to 7.0 (2026-10-05): started with an empty data folder and restored the backup
-  (`sdg-backup restore … --only mongodb`); the counts match. The 8.0 data files are kept in
-  `data/docker/db/mongodb/mongodb-data-8.0-before-migration/` until the new state has been used for a while
+  (`sdg-backup restore … --only mongodb`); the counts match. The 8.0 data files were kept as
+  `data/docker/db/mongodb/mongodb-data-8.0-before-migration/`; on 2026-12-31 they were checked against the 7.0 state
+  (same `dbHash` for all databases) and deleted
 - [x] Remove the old CouchDB and Redis containers and images from this machine
 - [x] Create the generator repository (`sdg-tag-heroes-dataset-generator`, public on GitHub). It replaces only the
   external sources; the pipeline computes the rest:
